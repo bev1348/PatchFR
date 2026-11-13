@@ -15,7 +15,12 @@ return {
         ["fawogae-plantation-mk04"]="Plantation de Fawogaés MK4",
         ["washer"]="Laveur MK1",
     },
+    ["fluid-description"] = {
+        ["acetylene"]="Brûle violemment, à manier avec précaution.",
+    },
     ["item-description"] = {
+        ["borax"]="Pas uniquement pour faire de la boue.",
+        ["calcium-carbide"]="Utilisé principalement pour produire de l'acétylène.",
         ["crushed-quartz"]="Pas tout à fait du sable, pas tout à fait du minerai.",
         ["gravel"]="Pierres moyennes.",
         ["limestone"]="Il s'agit d'une roche courante dans la région.",

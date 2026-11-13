@@ -14,6 +14,7 @@ return {
         ["electric-furnace"]="Four électrique. Chauffe et fait fondre des matériaux de haut niveau.",
         ["electric-mining-drill"]="Foreuse électrique. Capable d'utiliser un solvant de minage.",
         ["gun-turret"]="Tourelle mitrailleuse automatique. Le design semble étrangement familier.",
+        ["hidden-entity"]="Cette entité est taguée \"hidden\" (caché) et \"not-in-made-in\" (non-fabricable), et ne devrait pas être affichée dans les interfaces.",
         ["laser-turret"]="Tourelle laser à ciblage automatique. Pew pew!",
         ["radar"]="Radar électrique. Cartographie les secteurs distants et révèle une zone locale de taille moyenne.",
         ["steel-furnace"]="Four à combustion. Chauffe et fait fondre des matériaux de haut niveau.",
@@ -21,6 +22,7 @@ return {
     },
     ["entity-name"] = {
         ["air-compressor"]="Compresseur d'air",
+        ["arc-furnace"]="Four à arc",
         ["assembling-machine-1"]="Assembleur à vapeur",
         ["assembling-machine-2"]="Assembleur électrique",
         ["assembling-machine-3"]="Assembleur avancé",
@@ -63,6 +65,7 @@ return {
     ["fluid-name"] = {
         ["carbon-gas"]="Gaz carbonique",
         ["dirty-water"]="Eau polluée",
+        ["ethanol"]="Éthanol",
     },
     ["fuel-category-name"] = {
         ["steam-cell"]="Capsule/bobonne de vapeur",

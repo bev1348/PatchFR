@@ -14,6 +14,9 @@ return {
     },
     ["technology-name"] = {
         ["repair-pack"]="Pack d'outils",
+    },
+    ["fluid-description"] = {
+        ["molten-chromium"]="C'est du chrome, mec !",
     }
     -------------------------
 }

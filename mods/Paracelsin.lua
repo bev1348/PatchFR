@@ -9,6 +9,7 @@ return {
     },
     ["item-description"] = {
         ["accumulator-v2"]="Un accumulateur plus perfectionné. Les batteries utilisent de l'[fluid=nitric-acid].",
+        ["sphalerite"]="Composé de [item=zinc], de [item=iron-ore] et de [item=sulfur].",
     },
     ["recipe-description"] = {
         ["accumulator-v2"]="Un accumulateur plus perfectionné. Les batteries utilisent de l'[fluid=nitric-acid].",

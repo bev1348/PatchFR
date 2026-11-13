@@ -8,6 +8,7 @@ return {
         ["gold-cable"]="Câble en or",
         ["gold-plate"]="Plaque d'or",
         ["wood-darts-magazine"]="Chargeur de fléchettes en bois",
+        ["lumber"]="Bois d'œuvre",
     },
     ["technology-description"] = {
         ["automation-science-pack"]="Quittez Lignumis pour permettre la recherche technologique avancée.",

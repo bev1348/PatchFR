@@ -14,15 +14,19 @@ return {
     },
     ["fluid-description"] = {
         ["blood"]="C'est pour le Dieu du Sang.",
+        ["nitrous-oxide"]="Également connu sous le nom de gaz hilarant. Ne pas inhaler.",
     },
     ["fluid-name"] = {
         ["arthropod-blood"]="Sang d'arthropode",
         ["milk"]="Lait de korlex",
+        ["ethanol"]="Éthanol",
+        ["nitrous-oxide"]="Protoxyde d'azote",
     },
     ["item-description"] = {
         ["chitin"]="Composant principal de l'exosquelette des arthropodes.",
         ["chitosan"]="Il s'agit simplement d'un polysaccharide linéaire très utile.",
         ["fertilizer"]="Nourriture pour les plantes.",
+        ["in-vitro-meat"]="N'a pas le goût d'un hamburger...",
         ["moss"]="Certains peuvent coder le rythme des algues.",
         ["ralesia"]="Fleur génétiquement modifiée sur mesure.",
         ["spidertron-remote"]="Permet d'envoyer des commandes de déplacement simples à la monture depuis la carte ou le monde.",

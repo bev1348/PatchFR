@@ -10,7 +10,7 @@ return {
     ["item-name"] = {
         ["copper-plate"]="Lingot de cuivre",
         ["iron-plate"]="Lingot de fer",
-        ["kr-ai-core"]="Cœur de la recherche sur l'IA",
+        ["kr-ai-core"]="Noyau de la recherche sur l'IA",
         ["kr-lithium"]="Lithium de faible qualité",
         ["kr-silicon"]="Silicium de faible pureté",
         ["steel-plate"]="Lingot d'acier",

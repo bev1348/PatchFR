@@ -11,6 +11,7 @@ return {
         ["chocolate"]="Chocolat fini prêt à être fondu ou utilisé directement.",
         ["cucumber"]="Concombre",
         ["egg"]="Ingrédient essentiel à la pâtisserie, produit aussi à partir de blé et d'eau.",
+        ["flour"]="Farine",
         ["garlic"]="Ail",
         ["glass"]="Matériau transparent pour fabriquer des bocaux et des récipients.",
         ["gravel"]="Petits fragments de roche pour la construction de base.",
@@ -28,6 +29,7 @@ return {
     },
     ["item-name"] = {
         ["glass"]="Verre",
+        ["potato"]="Pommes de terre",
         ["salt"]="Sel",
     },
     ["recipe-name"] = {

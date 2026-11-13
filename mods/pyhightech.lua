@@ -12,6 +12,7 @@ return {
         ["advanced-circuit"]="Carte de circuit imprimé complexe",
         ["electronic-circuit"]="Carte de circuit imprimé simple",
         ["processing-unit"]="Carte de circuit imprimé de haute technologie",
+        ["microchip"]="Puces électroniques",
         ["silicon"]="Silicium",
         ["silicon-wafer"]="Tranche de silicium",
     },

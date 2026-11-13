@@ -1,4 +1,22 @@
 ---------------------------------------------------------------------------------------------------
+Version: 2.1.5
+Date: 11.11.2026
+  Locale:
+    - Ajout des mods suivants : Adjustable-Inventory-Size, Any Planet Start, Bitey, 
+      Copper construction robots, Dynamic Rain, Factory Planning Room, Fulgora Replicators, 
+      Genshin Impact Skin, Gun range visualizer, Kitty Cat, Microwave Transmission, Minecraft skin, 
+      New Gear Girl Character 2.0, Personal Book, pikachu skin, 
+      The Wickerbeast (Playable Character), Thruster Upgrades, Tianyi Skin et Winter is Coming
+    - Mise à jour des mods suivants : 248k Redux Mod, Abandoned Ruins - Updated (core), 
+      Actual Craft Time 2.0, Artisanal Reskins: Angel's Mods, Artisanal Reskins: Bob's Mods, 
+      Artisanal Reskins: Library, Barreling Machines, Better Victory Screen, Bio Industries, Carna, 
+      Deep Mine 2, Exotic Space Industries, LavaBlock, LTN - Logistic Train Network, 
+      Lua API global Variable Viewer, MFerrari lib, Miniloader (Redux), Nullius, 
+      Panglia Planet BETA5, Planet Foliax, Planet Paracelsin 🌐, Plutonium Energy, 
+      Reverse Factory, Rift Rail (裂隙铁路), Rigor Module, Robot Army, Sosciencity [WIP], 
+      Team Competition, Train Upgrader, Vacuum Cleaner, Warp Drive Machine Expansion, 
+      Warptorio 2.0 (Space Age) et What Items Do I Have?
+---------------------------------------------------------------------------------------------------
 Version: 2.1.4
 Date: 04.10.2026
   Locale:

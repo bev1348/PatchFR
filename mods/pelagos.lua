@@ -5,6 +5,13 @@ return {
         ["canex-excavator"]="Excavatrice diesel",
         ["steam-inserter"]="Bras à vapeur",
     },
+    ["fluid-description"] = {
+        ["ethanol"]="Alcool produit par fermentation",
+        ["methane"]="Gaz inflammable, utile comme combustible et précurseur chimique.",
+    },
+    ["fluid-name"] = {
+        ["ethanol"]="Éthanol",
+    },
     ["item-description"] = {
         ["coconut"]="Noix de coco fraîche. Fruit polyvalent qui peut être consommé, brûlé ou transformé.",
     },

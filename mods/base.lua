@@ -145,6 +145,9 @@ return {
         ["personal-roboport-equipment"]="Roboport personnel",
         ["solar-panel-equipment"]="Panneau solaire portatif",
     },
+    ["fluid-description"] = {
+        ["water"]="",
+    },
     ["fuel-category-name"] = {
         ["chemical"]="Combustible",
     },

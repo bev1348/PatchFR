@@ -6,6 +6,7 @@ return {
         ["steel-furnace"]="Four en acier MK1",
     },
     ["item-name"] = {
+        ["aluminium-plate"]="Plaque d'aluminium",
         ["gold-plate"]="Plaque d'or",
     }
     -------------------------

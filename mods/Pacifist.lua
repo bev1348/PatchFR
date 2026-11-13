@@ -28,6 +28,8 @@ return {
     },
     ["item-description"] = {
         ["capture-robot-rocket"]="Sonde le [entity=biter-spawner] ciblé et le convertit en un [entity=captive-biter-spawner].",
+        ["kcat-cat"]="Un chat tout mignon.",
+
     },
     ["item-group-name"] = {
         ["combat"]="Équipement",
