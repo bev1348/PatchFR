@@ -13,9 +13,6 @@ return {
     },
     ["item-name"] = {
         ["solar-panel"]="Panneau solaire MK1",
-    },
-    ["technology-name"] = {
-        ["electric-energy-accumulators-1"]="Accumulateur MK2",
     }
     -------------------------
 }

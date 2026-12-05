@@ -1,4 +1,13 @@
 ---------------------------------------------------------------------------------------------------
+Version: 2.1.6
+Date: 06.12.2026
+  Locale:
+    - Mise à jour des mods suivants : 248k Redux Mod, Fulgora Replicators, Lignumis, 
+      Mandatory Spaghetti, Mission Tasks - A collaborative TODO list, More Ammo, Planet Foliax, 
+      Planet OMNI🔵, Planet Paracelsin 🌐, Pyanodons Alien Life, Rail Logistics Dispatcher, 
+      Rapid Belts, Rift Rail (裂隙铁路), Shield Generators, Sosciencity [WIP], Spidertron Extended, 
+      Water Spitters et Winter is Coming
+---------------------------------------------------------------------------------------------------
 Version: 2.1.5
 Date: 11.11.2026
   Locale:

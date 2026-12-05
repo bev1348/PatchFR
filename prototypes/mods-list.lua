@@ -114,6 +114,7 @@ return {
     "pyindustry",
     "pypetroleumhandling",
     "pyrawores",
+    "rapid-belts-t4",
     "reskins-bobs",
     "RibbonMaze20",
     "robotworld-continued",

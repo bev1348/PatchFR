@@ -324,7 +324,6 @@ return {
         ["chemical-science-pack"]="Pack de science chimique",
         ["effect-transmission"]="Diffusion des modules",
         ["efficiency-module"]="Module d'efficacité",
-        ["electric-energy-accumulators-1"]="Accumulateurs électriques",
         ["electric-engine"]="Moteur électrique",
         ["electric-mining-drill"]="Foreuse électrique",
         ["electronics"]="Électronique",

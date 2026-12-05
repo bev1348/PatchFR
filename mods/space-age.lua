@@ -21,6 +21,7 @@ return {
         ["railgun-turret"]="Tourelle à canon électromagnétique à longue portée. Efficace contre les ennemis et les astéroïdes.",
         ["rocket-silo"]="Utilisé pour envoyer des objets et des joueurs sur des plateformes spatiales.",
         ["rocket-turret"]="",
+        ["turbo-splitter"]="Sépare et/ou rassemble équitablement le contenu des convoyeurs.",
     },
     ["entity-name"] = {
         ["captive-biter-spawner"]="Nid de Biters captif",

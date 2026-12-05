@@ -5,6 +5,7 @@ return {
         ["steam-inserter"]="Bras robotisé à vapeur",
     },
     ["item-name"] = {
+        ["advanced-repair-pack"]="Kit de réparation avancé",
         ["gold-cable"]="Câble en or",
         ["gold-plate"]="Plaque d'or",
         ["wood-darts-magazine"]="Chargeur de fléchettes en bois",
@@ -16,6 +17,7 @@ return {
         ["steam-power"]="Production de vapeur de base",
     },
     ["technology-name"] = {
+        ["advanced-repair-pack"]="Kit de réparation avancé",
         ["automation"]="Automatisation électrique",
         ["steam-automation"]="Automatisation à la vapeur",
         ["tree-seeding"]="Agriculture de base",
