@@ -6,6 +6,6 @@
     "contact": "",
     "homepage": "http://mods.join.factorio-francophone.ovh/",
     "factorio_version": "2.1",
-    "dependencies": ["base >= 2.1"],
+    "dependencies": ["base >= 2.1", "(?) pycoalprocessing", "(?) pyindustry", "(?) pypostprocessing"],
     "description": "Ce mod permet, à lui seul, d'obtenir la traduction française de plus de 600 mods ! Un outil indispensable pour jouer sans s'embarrasser des termes anglais.\nIl reprend tous les mods AAI, Angel's, Bob's, Omni, IR3, BZ, Pyanodons, ESI, 5Dim mais aussi RSO, Bottleneck, Squeak Through, LTN, Nullius, 248k, YARM, ... et beaucoup, beaucoup d'autres encore.\nLa liste complète se trouve dans la description.\n\nThis mod provides a locale (translation) of more than 600 mods into French."
 }
